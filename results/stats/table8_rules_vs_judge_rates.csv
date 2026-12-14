@@ -1,0 +1,13 @@
+model,config,n,rules_fab_%,judge_fab_%,difference_pts
+Qwen3-4B,baseline,412,15.0,11.9,-3.2
+Qwen3-4B,descriptive_errors,412,1.7,1.2,-0.5
+Qwen3-4B,strict_grounding,324,7.7,15.7,8.0
+Qwen3-4B,self_verify,412,12.1,9.0,-3.2
+Qwen3-8B,baseline,456,42.3,38.2,-4.2
+Qwen3-8B,descriptive_errors,456,0.7,0.2,-0.4
+Qwen3-8B,strict_grounding,456,29.4,27.9,-1.5
+Qwen3-8B,self_verify,456,25.7,21.7,-3.9
+Llama3.1-8B,baseline,464,67.9,64.9,-3.0
+Llama3.1-8B,descriptive_errors,464,23.9,16.6,-7.3
+Llama3.1-8B,strict_grounding,468,32.1,33.8,1.7
+Llama3.1-8B,self_verify,464,10.1,9.5,-0.6

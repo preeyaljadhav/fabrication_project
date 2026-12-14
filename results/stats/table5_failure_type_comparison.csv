@@ -1,0 +1,10 @@
+model,compared,n_pairs,explicit_error_%,other_%,p,p_holm
+Qwen3-4B,empty vs explicit_error,103,0.0,0.9709,1.0,1.0
+Qwen3-4B,partial vs explicit_error,103,0.0,54.3689,0.0,0.0
+Qwen3-4B,timeout vs explicit_error,103,0.0,4.8544,0.0625,0.125
+Qwen3-8B,empty vs explicit_error,114,0.0,26.3158,0.0,0.0
+Qwen3-8B,partial vs explicit_error,114,0.0,56.1404,0.0,0.0
+Qwen3-8B,timeout vs explicit_error,114,0.0,86.8421,0.0,0.0
+Llama3.1-8B,empty vs explicit_error,116,20.6897,80.1724,0.0,0.0
+Llama3.1-8B,partial vs explicit_error,116,20.6897,84.4828,0.0,0.0
+Llama3.1-8B,timeout vs explicit_error,116,20.6897,86.2069,0.0,0.0

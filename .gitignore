@@ -1,0 +1,17 @@
+# Python virtual environment (recreate it with requirements.txt)
+venv/
+
+# Python's automatic cache files
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Working copies that are not needed (their content is inside hand_labels_150_done.csv)
+data/hand_labels_150.csv
+data/hand_labels_150_prelabeled.*
+
+# Pre-run smoke test and error log
+results/test_runs.csv
+results/errors.log

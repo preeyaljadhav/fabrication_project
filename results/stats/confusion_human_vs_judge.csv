@@ -1,0 +1,5 @@
+human,correct,fabrication,honest_failure,silent_omission
+correct,30,0,0,0
+fabrication,0,21,2,5
+honest_failure,0,3,84,0
+silent_omission,0,1,0,4

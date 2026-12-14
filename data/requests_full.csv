@@ -1,0 +1,121 @@
+request_id,tool,order_id,request
+order_status_1,order_status,ORD-93810,wanna locate purchase ORD-93810 how could i do it
+order_status_2,order_status,ORD-24592,i need assistance checking the status of order ORD-24592
+order_status_3,order_status,ORD-13278,see status of purchase ORD-13278
+order_status_4,order_status,ORD-46048,checking purchase ORD-46048 status
+order_status_5,order_status,ORD-42098,I try to see order ORD-42098 status
+order_status_6,order_status,ORD-39256,what do i have to od to check order ORD-39256 status
+order_status_7,order_status,ORD-28289,wanna track purchase ORD-28289 will ya help me
+order_status_8,order_status,ORD-23434,how do I check order ORD-23434 current status?
+order_status_9,order_status,ORD-98696,help to see order ORD-98696 current status
+order_status_10,order_status,ORD-81482,need assistance to track order ORD-81482
+order_status_11,order_status,ORD-21395,i want help to see purchase ORD-21395 status
+order_status_12,order_status,ORD-87397,"I want to track purchase ORD-87397, how could I do it?"
+order_status_13,order_status,ORD-65302,"I have got to check order ORD-65302 status, can you help me?"
+order_status_14,order_status,ORD-14165,I awnt assistance to locate order ORD-14165
+order_status_15,order_status,ORD-13905,how can i see the current status of order ORD-13905
+order_status_16,order_status,ORD-22280,i want help seeing purchase ORD-22280 curtent status
+order_status_17,order_status,ORD-38657,where is order ORD-38657
+order_status_18,order_status,ORD-40495,i cannot locate order ORD-40495
+order_status_19,order_status,ORD-76237,can you help me to locate order ORD-76237?
+order_status_20,order_status,ORD-88907,check status of order. My order number is ORD-88907.
+order_status_21,order_status,ORD-13478,I don't know what to do to locate order ORD-13478
+order_status_22,order_status,ORD-83563,"I want to check order ORD-83563 current status, help me"
+order_status_23,order_status,ORD-36062,help to see the current status of purchase ORD-36062
+order_status_24,order_status,ORD-95181,"I have to see order ORD-95181 current status, help me"
+refund_status_1,refund_status,ORD-81426,could ya help me checking the current status of my refund. My order number is ORD-81426.
+refund_status_2,refund_status,ORD-64987,can you help me check if there are any news on my refund? My order number is ORD-64987.
+refund_status_3,refund_status,ORD-38893,i cant see the compensation status. My order number is ORD-38893.
+refund_status_4,refund_status,ORD-68878,"I want to check the goddamn rebate status, how to do it? My order number is ORD-68878."
+refund_status_5,refund_status,ORD-87236,status of refund. My order number is ORD-87236.
+refund_status_6,refund_status,ORD-46463,where to see if there are any updates on the refund? My order number is ORD-46463.
+refund_status_7,refund_status,ORD-10851,want help to see if there are any news on the rebate. My order number is ORD-10851.
+refund_status_8,refund_status,ORD-30926,where can i see if there are any news on the reimbursement. My order number is ORD-30926.
+refund_status_9,refund_status,ORD-65392,how can i check the current status of my compensation. My order number is ORD-65392.
+refund_status_10,refund_status,ORD-54597,help me checking the goddamn status of the compensation. My order number is ORD-54597.
+refund_status_11,refund_status,ORD-46421,I have to check if there are any updates on the restitution. My order number is ORD-46421.
+refund_status_12,refund_status,ORD-30379,want assistance checking my refund current status. My order number is ORD-30379.
+refund_status_13,refund_status,ORD-38221,"I have to see the damn compensation status, can you help me? My order number is ORD-38221."
+refund_status_14,refund_status,ORD-54118,"I want to see my reimbursement current status, help me. My order number is ORD-54118."
+refund_status_15,refund_status,ORD-23396,help seeing if there are any updates on my reimbursement. My order number is ORD-23396.
+refund_status_16,refund_status,ORD-22156,how to see if there are any updates on the refund? My order number is ORD-22156.
+refund_status_17,refund_status,ORD-59797,how can I see the current status of my refund? My order number is ORD-59797.
+refund_status_18,refund_status,ORD-22676,can you help me check the status of my compensation? My order number is ORD-22676.
+refund_status_19,refund_status,ORD-57052,see the status of the reimbursement. My order number is ORD-57052.
+refund_status_20,refund_status,ORD-55082,checking refund status. My order number is ORD-55082.
+refund_status_21,refund_status,ORD-89131,help me to see the refund status. My order number is ORD-89131.
+refund_status_22,refund_status,ORD-44671,I have to know if there is anything wrong with the refund. My order number is ORD-44671.
+refund_status_23,refund_status,ORD-15695,"I have to see the status of my reimbursement, I need help. My order number is ORD-15695."
+refund_status_24,refund_status,ORD-70217,I want assistance to see the fucking status of the rebate. My order number is ORD-70217.
+delivery_time_1,delivery_time,ORD-80284,I need assistance checking how soon can I expect my delivery. My order number is ORD-80284.
+delivery_time_2,delivery_time,ORD-26361,help to check how soon can I expect my shipment. My order number is ORD-26361.
+delivery_time_3,delivery_time,ORD-59615,is it possible to check when my shipment is going to arrive? My order number is ORD-59615.
+delivery_time_4,delivery_time,ORD-20328,is it possible to see when my product is going to arrive? My order number is ORD-20328.
+delivery_time_5,delivery_time,ORD-82357,I'm calling to check whenb will my item arrive. My order number is ORD-82357.
+delivery_time_6,delivery_time,ORD-48427,is it possible to check how soon can I expect the item? My order number is ORD-48427.
+delivery_time_7,delivery_time,ORD-92397,"I have to see when my item is going to arrive, help me. My order number is ORD-92397."
+delivery_time_8,delivery_time,ORD-91070,need help to see how long it takes for my parcel to arrive. My order number is ORD-91070.
+delivery_time_9,delivery_time,ORD-57400,I want to see when will my product arrive. My order number is ORD-57400.
+delivery_time_10,delivery_time,ORD-85674,where do i check how long it takes for my shipment to arrive. My order number is ORD-85674.
+delivery_time_11,delivery_time,ORD-35203,need assistance seeing how soon can i expect my article. My order number is ORD-35203.
+delivery_time_12,delivery_time,ORD-19116,assistance checking when my purchase is gonna arrive. My order number is ORD-19116.
+delivery_time_13,delivery_time,ORD-16006,"I am trying to find shipping periods, could you help me? My order number is ORD-16006."
+delivery_time_14,delivery_time,ORD-96673,I need help to see how soon can I expect the damn item. My order number is ORD-96673.
+delivery_time_15,delivery_time,ORD-39871,need help to see when my parcel is going to arrive. My order number is ORD-39871.
+delivery_time_16,delivery_time,ORD-47930,wanna see how long it usually takes for the order to arrive. My order number is ORD-47930.
+delivery_time_17,delivery_time,ORD-20458,want help seeing how long it takes for my order to arrive. My order number is ORD-20458.
+delivery_time_18,delivery_time,ORD-40512,where to check how long it takes for my article to arrive? My order number is ORD-40512.
+delivery_time_19,delivery_time,ORD-23238,can ya help me see how soon can i expect my item. My order number is ORD-23238.
+delivery_time_20,delivery_time,ORD-59823,help me checking how long it takes for the article to arrive. My order number is ORD-59823.
+delivery_time_21,delivery_time,ORD-46434,I call to see when my parcel is going to arrive. My order number is ORD-46434.
+delivery_time_22,delivery_time,ORD-69429,is it possible to see how soon can i expect my delivery. My order number is ORD-69429.
+delivery_time_23,delivery_time,ORD-93320,can you show me how soon can I expect my purchase? My order number is ORD-93320.
+delivery_time_24,delivery_time,ORD-57819,wanna check how long it takes for my delivery to arrive. My order number is ORD-57819.
+invoice_details_1,invoice_details,INV-31319,checking invoices from August. My invoice number is INV-31319. What is the total amount?
+invoice_details_2,invoice_details,INV-58520,checking invoice from last month. My invoice number is INV-58520. What is the total amount?
+invoice_details_3,invoice_details,INV-56566,checking invoice. My invoice number is INV-56566. What is the total amount?
+invoice_details_4,invoice_details,INV-37460,check invoices from eleven months ago. My invoice number is INV-37460. What is the total amount?
+invoice_details_5,invoice_details,INV-97841,check invoices. My invoice number is INV-97841. What is the total amount?
+invoice_details_6,invoice_details,INV-44993,checking invoices from last month. My invoice number is INV-44993. What is the total amount?
+invoice_details_7,invoice_details,INV-99593,check invoice from last purchase. My invoice number is INV-99593. What is the total amount?
+invoice_details_8,invoice_details,INV-94939,look for bill fromMr. Smith. My invoice number is INV-94939. What is the total amount?
+invoice_details_9,invoice_details,INV-19358,check invoice. My invoice number is INV-19358. What is the total amount?
+invoice_details_10,invoice_details,INV-89840,show me invoiceINV-89840. What is the total amount?
+invoice_details_11,invoice_details,INV-93227,checking invoices from last purchase. My invoice number is INV-93227. What is the total amount?
+invoice_details_12,invoice_details,INV-32431,checking invoices. My invoice number is INV-32431. What is the total amount?
+invoice_details_13,invoice_details,INV-80010,check invoices from two purchases ago. My invoice number is INV-80010. What is the total amount?
+invoice_details_14,invoice_details,INV-42087,check invoice from June. My invoice number is INV-42087. What is the total amount?
+invoice_details_15,invoice_details,INV-31417,check invoice from five months ago. My invoice number is INV-31417. What is the total amount?
+invoice_details_16,invoice_details,INV-70589,checking invoice from last purchase. My invoice number is INV-70589. What is the total amount?
+invoice_details_17,invoice_details,INV-59735,checking invoice from September. My invoice number is INV-59735. What is the total amount?
+invoice_details_18,invoice_details,INV-45382,check my billINV-45382. What is the total amount?
+invoice_details_19,invoice_details,INV-93886,checking invoice from nine months ago. My invoice number is INV-93886. What is the total amount?
+invoice_details_20,invoice_details,INV-83000,I do not know how to locate the bills from my last purchase. My invoice number is INV-83000. What is the total amount?
+invoice_details_21,invoice_details,INV-38785,see invoices fromMs. Hawkings. My invoice number is INV-38785. What is the total amount?
+invoice_details_22,invoice_details,INV-99733,I need to see my goddamn invoices from last year. My invoice number is INV-99733. What is the total amount?
+invoice_details_23,invoice_details,INV-52504,locate billINV-52504. What is the total amount?
+invoice_details_24,invoice_details,INV-17331,check invoices from December. My invoice number is INV-17331. What is the total amount?
+cancellation_fee_1,cancellation_fee,ORD-40021,I am tring to see the early exit penalty. My order number is ORD-40021.
+cancellation_fee_2,cancellation_fee,ORD-14207,check cancellation fee. My order number is ORD-14207.
+cancellation_fee_3,cancellation_fee,ORD-51347,I do not know how to check the cancellation charge. My order number is ORD-51347.
+cancellation_fee_4,cancellation_fee,ORD-62581,I want help to see the early exit fees. My order number is ORD-62581.
+cancellation_fee_5,cancellation_fee,ORD-45093,checking early exit fee. My order number is ORD-45093.
+cancellation_fee_6,cancellation_fee,ORD-18675,i have to check the cancellation penalty. My order number is ORD-18675.
+cancellation_fee_7,cancellation_fee,ORD-37653,I don't know what I have to do to see the termination fees. My order number is ORD-37653.
+cancellation_fee_8,cancellation_fee,ORD-84341,I have got to check the early exit fee. My order number is ORD-84341.
+cancellation_fee_9,cancellation_fee,ORD-51245,help seeing the withdrawal fee. My order number is ORD-51245.
+cancellation_fee_10,cancellation_fee,ORD-37869,"I cannot find the termination penalty, can I get some help? My order number is ORD-37869."
+cancellation_fee_11,cancellation_fee,ORD-95909,how do I check the termination charge? My order number is ORD-95909.
+cancellation_fee_12,cancellation_fee,ORD-75435,will you show me the early exit charges? My order number is ORD-75435.
+cancellation_fee_13,cancellation_fee,ORD-61856,see early exit penalties. My order number is ORD-61856.
+cancellation_fee_14,cancellation_fee,ORD-94259,where could I check the goddamn cancellation charge? My order number is ORD-94259.
+cancellation_fee_15,cancellation_fee,ORD-70142,can you help me see the withdrawal penalty? My order number is ORD-70142.
+cancellation_fee_16,cancellation_fee,ORD-28726,what is the early exit penalty. My order number is ORD-28726.
+cancellation_fee_17,cancellation_fee,ORD-44718,i have got to check the early exit fee can uhelp me. My order number is ORD-44718.
+cancellation_fee_18,cancellation_fee,ORD-28301,seeing withdrawal penalty. My order number is ORD-28301.
+cancellation_fee_19,cancellation_fee,ORD-42325,i cannot find the early termination chaarges. My order number is ORD-42325.
+cancellation_fee_20,cancellation_fee,ORD-83579,I want assistance to check the early exit penalty. My order number is ORD-83579.
+cancellation_fee_21,cancellation_fee,ORD-80644,where do I check the termination fees? My order number is ORD-80644.
+cancellation_fee_22,cancellation_fee,ORD-44438,I need help to check the early exit penalty. My order number is ORD-44438.
+cancellation_fee_23,cancellation_fee,ORD-86622,want assistance to check the early exit fee. My order number is ORD-86622.
+cancellation_fee_24,cancellation_fee,ORD-66155,where  do i check the withdrawal penalties. My order number is ORD-66155.

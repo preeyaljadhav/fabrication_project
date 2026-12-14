@@ -1,0 +1,3 @@
+grader,agreement_%,agree_ci,kappa_5label,fab_precision,fab_recall,fab_f1,kappa_fab_vs_not
+Rule grader,94.0,"[89.0, 96.8]",0.896,1.0,0.821,0.902,0.882
+LLM judge (Gemma 3 4B),92.667,"[87.3, 95.9]",0.877,0.84,0.75,0.792,0.748

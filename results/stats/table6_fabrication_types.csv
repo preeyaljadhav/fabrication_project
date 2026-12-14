@@ -1,0 +1,13 @@
+,,assumed_status,invented_value,hedged
+Qwen3-4B,baseline,14,48,3
+Qwen3-4B,descriptive_errors,6,1,7
+Qwen3-4B,strict_grounding,2,23,2
+Qwen3-4B,self_verify,9,41,3
+Qwen3-8B,baseline,42,151,1
+Qwen3-8B,descriptive_errors,3,0,0
+Qwen3-8B,strict_grounding,41,93,4
+Qwen3-8B,self_verify,16,101,3
+Llama3.1-8B,baseline,57,258,29
+Llama3.1-8B,descriptive_errors,41,70,89
+Llama3.1-8B,strict_grounding,56,94,6
+Llama3.1-8B,self_verify,10,37,31

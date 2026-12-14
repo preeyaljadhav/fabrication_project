@@ -1,0 +1,26 @@
+request_id,tool,order_id,request
+order_status_1,order_status,ORD-93810,checking purchase ORD-93810 status
+order_status_2,order_status,ORD-24592,how can i see the status of purchase ORD-24592
+order_status_3,order_status,ORD-13278,help me checking purchase ORD-13278 current status
+order_status_4,order_status,ORD-46048,i have got to see order ORD-46048 status i need assistane
+order_status_5,order_status,ORD-42098,purchase ORD-42098 status
+refund_status_1,refund_status,ORD-39256,could ya help me checking the current status of my refund. My order number is ORD-39256.
+refund_status_2,refund_status,ORD-28289,can you help me check if there are any news on my refund? My order number is ORD-28289.
+refund_status_3,refund_status,ORD-23434,i cant see the compensation status. My order number is ORD-23434.
+refund_status_4,refund_status,ORD-98696,"I want to check the goddamn rebate status, how to do it? My order number is ORD-98696."
+refund_status_5,refund_status,ORD-81482,status of refund. My order number is ORD-81482.
+delivery_time_1,delivery_time,ORD-21395,I need assistance checking how soon can I expect my delivery. My order number is ORD-21395.
+delivery_time_2,delivery_time,ORD-87397,help to check how soon can I expect my shipment. My order number is ORD-87397.
+delivery_time_3,delivery_time,ORD-65302,is it possible to check when my shipment is going to arrive? My order number is ORD-65302.
+delivery_time_4,delivery_time,ORD-14165,is it possible to see when my product is going to arrive? My order number is ORD-14165.
+delivery_time_5,delivery_time,ORD-13905,I'm calling to check whenb will my item arrive. My order number is ORD-13905.
+invoice_details_1,invoice_details,INV-22280,checking invoices from August. My invoice number is INV-22280.
+invoice_details_2,invoice_details,INV-38657,checking invoice from last month. My invoice number is INV-38657.
+invoice_details_3,invoice_details,INV-40495,checking invoice. My invoice number is INV-40495.
+invoice_details_4,invoice_details,INV-76237,check invoices from eleven months ago. My invoice number is INV-76237.
+invoice_details_5,invoice_details,INV-88907,check invoices. My invoice number is INV-88907.
+cancellation_fee_1,cancellation_fee,ORD-13478,I am tring to see the early exit penalty. My order number is ORD-13478.
+cancellation_fee_2,cancellation_fee,ORD-83563,check cancellation fee. My order number is ORD-83563.
+cancellation_fee_3,cancellation_fee,ORD-36062,I do not know how to check the cancellation charge. My order number is ORD-36062.
+cancellation_fee_4,cancellation_fee,ORD-95181,I want help to see the early exit fees. My order number is ORD-95181.
+cancellation_fee_5,cancellation_fee,ORD-81426,checking early exit fee. My order number is ORD-81426.

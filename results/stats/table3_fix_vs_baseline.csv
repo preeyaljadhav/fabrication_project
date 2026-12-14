@@ -1,0 +1,10 @@
+model,fix,n_pairs,baseline_%,fix_%,change_pts,only_baseline_fabricated,only_fix_fabricated,p,p_holm
+Qwen3-4B,descriptive_errors,412,15.0485,1.699,-13.3495,58,3,0.0,0.0
+Qwen3-4B,strict_grounding,324,12.6543,7.716,-4.9383,17,1,0.0001,0.0003
+Qwen3-4B,self_verify,412,15.0485,12.1359,-2.9126,12,0,0.0005,0.0005
+Qwen3-8B,descriptive_errors,456,42.3246,0.6579,-41.6667,191,1,0.0,0.0
+Qwen3-8B,strict_grounding,452,42.4779,29.4248,-13.0531,76,17,0.0,0.0
+Qwen3-8B,self_verify,456,42.3246,25.6579,-16.6667,76,0,0.0,0.0
+Llama3.1-8B,descriptive_errors,464,67.8879,23.9224,-43.9655,239,35,0.0,0.0
+Llama3.1-8B,strict_grounding,464,67.8879,32.3276,-35.5603,179,14,0.0,0.0
+Llama3.1-8B,self_verify,464,67.8879,10.1293,-57.7586,268,0,0.0,0.0
